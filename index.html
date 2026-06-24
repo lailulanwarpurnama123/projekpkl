@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Web Jurusan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <!-- LOGIN -->
+
+    <div class="login-box" id="login">
+
+       <h1 id="judul">SMK INFORMATIKA KOTA SERANG</h1>
+
+<p id="subjudul">Silahkan masukan email anda</p>
+
+        <input type="text" id="username" placeholder="Username">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="proseslogin()">Login</button>
+
+    </div>
+
+
+
+    <!-- DASHBOARD -->
+
+    <div class="dashboard" id="dashboard">
+
+        <nav>
+
+            <h2>WEB JURUSAN</h2>
+
+            <button onclick="logout()">Logout</button>
+
+        </nav>
+
+
+        <h1>Selamat Datang</h1>
+
+        <p>Pilih Jurusan untuk melihat informasi</p>
+
+
+       <div class="container">
+
+    <div class="card tkj" id="cardTKJ" onclick="showTKJ()">
+
+        <h2>TKJ</h2>
+
+        <p>Teknik Komputer dan Jaringan</p>
+
+    </div>
+
+    
+    <div class="card akl" id="cardAKL" onclick="showAKL()">
+
+        <h2>AKL</h2>
+
+        <p>Akuntansi dan Keuangan Lembaga</p>
+
+    </div>
+
+
+    <!-- Tambahkan ini -->
+
+    <div class="card profil" onclick="showProfil()">
+
+        <h2>Profil Siswa</h2>
+
+        <p>Lihat dan Edit Profil</p>
+
+    </div>
+
+</div>
+        </div>
+
+
+        <div class="info" id="info">
+
+            Klik salah satu jurusan.
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

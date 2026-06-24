@@ -1,0 +1,371 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    min-height:100vh;
+
+
+    /* Background Informatika */
+
+    background:
+
+    linear-gradient(
+
+    rgba(0,0,0,0.7),
+
+    rgba(0,0,0,0.7)
+
+    ),
+
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
+
+
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+.overlay{
+
+    width:100%;
+
+    min-height:100vh;
+
+}
+
+
+/* LOGIN */
+
+.login-box{
+
+    width:350px;
+
+    margin:auto;
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+
+    background:rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+
+.login-box h1{
+
+    margin-bottom:10px;
+
+}
+
+
+.login-box input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+}
+
+
+.login-box button{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:20px;
+
+    background:#00b894;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+
+.login-box button:hover{
+
+    opacity:0.8;
+
+}
+
+
+
+/* DASHBOARD */
+
+.dashboard{
+
+    display:none;
+
+    color:white;
+
+}
+
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:20px 50px;
+
+    background:rgba(0,0,0,0.3);
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+nav button{
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+
+.dashboard h1{
+
+    text-align:center;
+
+    margin-top:40px;
+
+}
+
+
+.dashboard p{
+
+    text-align:center;
+
+}
+
+
+.container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:50px;
+
+    margin-top:50px;
+
+}
+
+
+.card{
+
+    width:300px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.tkj{
+
+    background:#009970;
+
+}
+
+
+.akl{
+
+    background:#f1c40f;
+
+    color:black;
+
+}
+
+
+.info{
+
+    width:70%;
+
+    margin:40px auto;
+
+    padding:30px;
+
+    background:rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+    
+    color:white;
+
+}.profil{
+
+    background:#3498db;
+
+}
+
+
+.profil-box{
+
+    text-align:left;
+
+}
+
+
+.profil-box input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    border:none;
+
+    border-radius:10px;
+
+}
+
+
+.profil-box button{
+
+    margin-top:15px;
+
+    padding:12px;
+
+    width:100%;
+
+    background:#3498db;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}.profil-page{
+
+    display:block;
+
+    color:white;
+
+    padding:30px;
+
+}.info h2{
+
+    color:white;
+
+}
+
+.info p{
+
+    color:white;
+
+}table{
+
+    width:100%;
+
+    background:white;
+
+    color:black;
+
+    border-collapse:collapse;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+
+}
+
+th{
+
+    background:linear-gradient(90deg,#27ae60,#2ecc71);
+
+    color:white;
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:12px;
+
+    color:black;
+
+}
+
+tr:nth-child(even){
+
+    background:#f2f2f2;
+
+}
+
+tr:hover{
+
+    background:#dff9fb;
+
+}

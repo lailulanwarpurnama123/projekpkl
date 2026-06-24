@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Profil Siswa</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="profil-page">
+
+<nav>
+
+<h2>PROFIL SISWA</h2>
+
+<button onclick="window.location='index.html'">
+
+Kembali
+
+</button>
+
+</nav>
+
+
+<div class="info">
+
+<h2>Data Siswa</h2>
+
+<br>
+
+<p><b>Nama :</b> <span id="nama"></span></p>
+
+<br>
+
+<p><b>Kelas :</b> <span id="kelas"></span></p>
+
+<br>
+
+<p><b>Email :</b> <span id="email"></span></p>
+
+<br>
+
+<p><b>Jurusan :</b> <span id="jurusan"></span></p>
+
+<br>
+
+<p><b>Deskripsi Jurusan :</b></p>
+
+<p id="deskripsi"></p>
+
+</div>
+
+</div>
+
+
+<script>
+
+document.getElementById("nama").innerHTML=
+
+localStorage.getItem("nama");
+
+
+document.getElementById("kelas").innerHTML=
+
+localStorage.getItem("kelas");
+
+
+document.getElementById("email").innerHTML=
+
+localStorage.getItem("email");
+
+
+document.getElementById("jurusan").innerHTML=
+
+localStorage.getItem("jurusan");
+
+
+document.getElementById("deskripsi").innerHTML=
+
+localStorage.getItem("deskripsi");
+
+</script>
+
+</body>
+
+</html>
